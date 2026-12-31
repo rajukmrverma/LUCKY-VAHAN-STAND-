@@ -6,3 +6,4 @@ body.alog .chipsbar{display:none}
 .ring{position:relative;display:grid;place-items:center;width:160px;height:160px}.ring:before{content:"";position:absolute;inset:0;border-radius:50%;border:6px solid #fff2;border-top-color:var(--a);border-right-color:var(--v);animation:spin 1s linear infinite}
 .song{display:flex;gap:8px;align-items:center}.song span{flex:1;color:#3dff8f;font-size:12px}.song button{width:auto;padding:6px 12px;margin:0}
 details{border:1px solid #fff3;border-radius:18px;padding:10px;margin:8px 0}summary{cursor:pointer;font-weight:700}
+body:not(.staff) .player.open>.next{display:block!important}
