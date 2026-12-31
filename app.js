@@ -7,7 +7,7 @@ $('credits').textContent=`${CONFIG.ADMIN} | ${CONFIG.DEVELOPER} | WhatsApp ${CON
 CONFIG.SOCIAL.forEach(([n,u])=>{const a=el('a',n);a.href=u;a.target='_blank';a.rel='noopener';$('social').append(a)});
 const audio=new Audio();
 CONFIG.MUSIC.forEach((t,i)=>$('track').add(new Option(t[0],i)));
-function load(){const i=$('track').value,t=CONFIG.MUSIC[i];audio.src=t[1];audio.loop=true;audio.volume=$('vol').value=localStorage.getItem('v'+i)??t[2];localStorage.setItem('t',i)}
+function load(){const i=CONFIG.MUSIC[$('track').value]?$('track').value:0,t=CONFIG.MUSIC[i];$('track').value=i;if(!t)return;audio.src=t[1];audio.loop=true;audio.volume=$('vol').value=localStorage.getItem('v'+i)??t[2];localStorage.setItem('t',i)}
 $('track').value=localStorage.getItem('t')||0;load();
 $('track').onchange=()=>{load();audio.play();$('play').textContent='❚❚'};
 $('vol').oninput=e=>{audio.volume=e.target.value;localStorage.setItem('v'+$('track').value,e.target.value)};
