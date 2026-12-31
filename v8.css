@@ -1,0 +1,8 @@
+.term{height:150px;font-size:12px}.quick{display:none}
+.chipsbar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}
+.chipsbar button{width:auto;margin:0;padding:10px 13px;border-radius:30px;animation:float 4s ease-in-out infinite}
+.chipsbar button:nth-child(even){animation-delay:-2s}.chipsbar .on{background:var(--a);color:#160d26;box-shadow:0 0 16px var(--a)}
+body.alog .chipsbar{display:none}
+.ring{position:relative;display:grid;place-items:center;width:160px;height:160px}.ring:before{content:"";position:absolute;inset:0;border-radius:50%;border:6px solid #fff2;border-top-color:var(--a);border-right-color:var(--v);animation:spin 1s linear infinite}
+.song{display:flex;gap:8px;align-items:center}.song span{flex:1;color:#3dff8f;font-size:12px}.song button{width:auto;padding:6px 12px;margin:0}
+details{border:1px solid #fff3;border-radius:18px;padding:10px;margin:8px 0}summary{cursor:pointer;font-weight:700}

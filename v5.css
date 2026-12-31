@@ -9,3 +9,6 @@ body.alog #user,body.alog .nav,body.alog footer{display:none!important}
 #auth>h2{display:none}body.alog #auth>h2{display:block}
 .bars{display:flex;gap:6px;align-items:flex-end;height:150px;text-align:center;font-size:10px}
 .bars div{flex:1}.bars i{display:block;background:var(--a);border-radius:6px 6px 0 0}
+body:not(.staff) .tools,body:not(.staff) .player .next{display:none!important}
+.enter{position:fixed;inset:0;z-index:20;background:#0e0c16ee;display:grid;place-content:center;justify-items:center;gap:14px;padding:30px}.enter img{width:110px}.enter button{width:240px}
+.item{display:flex;gap:10px;align-items:center;margin:8px 0}.item input[type=checkbox]{width:24px;height:24px;flex:none}.item img{width:60px;height:60px;border-radius:12px;object-fit:cover}

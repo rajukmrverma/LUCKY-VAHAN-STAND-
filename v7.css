@@ -1,0 +1,11 @@
+.nav{display:none!important}
+.drawer{position:fixed;left:10px;bottom:12px;z-index:9;display:flex;flex-direction:column-reverse;align-items:flex-start;gap:7px;max-height:85vh}
+.drawer button{width:auto;margin:0;padding:11px 16px;border-radius:30px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);background:#2b2745d9;color:#fff;border:1px solid #fff4;text-align:left}
+.drawer>button{width:56px;height:56px;border-radius:50%;text-align:center;font-size:22px;background:var(--a);color:#160d26}
+.drawer .menu{display:flex;flex-direction:column;align-items:flex-start;gap:6px;overflow:auto;max-height:calc(85vh - 64px)}
+.drawer .menu button{animation:slide .25s both}.drawer .menu .on{background:var(--a);color:#160d26}
+@keyframes slide{from{transform:translateX(-120%);opacity:0}}
+body.alog .drawer{display:none}
+body[data-p=Home] #info>:nth-child(n+2),body[data-p=Suvidha] #info>:not(:nth-child(2)):not(:nth-child(3)),body[data-p=Prices] #info>:not(:nth-child(4)){display:none}
+.quick{grid-template-columns:repeat(3,1fr)}.quick button{font-size:13px;padding:14px 4px;border-radius:22px}
+.card{border-radius:30px}.term{height:64px}

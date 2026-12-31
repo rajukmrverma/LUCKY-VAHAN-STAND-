@@ -5,3 +5,6 @@ LUCKY VAHAN STAND
 4. Saari files aur music folder GitHub par upload karein.
 5. Nayi files v4.js aur v4.css bhi upload karein.
 6. v5.js, v5.css aur icons folder bhi upload karein.
+7. v6.js bhi upload karein.
+8. v7.js, v7.css aur parking folder bhi upload karein.
+9. v8.js, v8.css upload karein aur v8.sql SQL Editor me Run karein.
