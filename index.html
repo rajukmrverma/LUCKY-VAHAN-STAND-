@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lucky Vahan Stand</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="v2.css"><link rel="stylesheet" href="v3.css"><link rel="stylesheet" href="v4.css"><link rel="stylesheet" href="v5.css"></head><body>
+<div id="loader"><div class="logo">LVS</div><div class="bar"></div></div>
+<main class="shell">
+<header><div class="logo">LVS</div><h1>LUCKY VAHAN STAND</h1><p>Surakshit parking, aasaan booking</p>
+<div class="row"><button id="mode">Light / Dark</button><label class="chip">Rang <input type="color" id="color" value="#e9c46a"></label></div></header>
+<section id="auth" class="card">
+<input id="email" type="email" placeholder="Email"><input id="pass" type="password" placeholder="Password (naya password bhi yahin)">
+<button class="gold" id="login">Login</button><button id="signup">Naya account banayein</button>
+<button id="forgot">Password bhool gaye? OTP bhejein</button>
+<input id="otp" inputmode="numeric" maxlength="6" placeholder="6 digit OTP"><button id="reset">OTP se password badlein</button></section>
+<section id="user" hidden>
+<form id="book" class="card"><h2>Gaadi book karein</h2>
+<input name="name" placeholder="Poora naam" required><input name="mobile" placeholder="10 digit mobile" pattern="[0-9]{10}" required>
+<select name="category" id="cat"></select><input name="vehicle_no" placeholder="MH12AB1234" required>
+<label>Entry<input type="datetime-local" name="entry_at" required></label><label>Exit<input type="datetime-local" name="exit_at" required></label>
+<select name="pay_type"><option>Daily</option><option>Monthly</option></select>
+<label>Gaadi ki photo<input type="file" name="vphoto" accept="image/jpeg,image/png,image/webp" required></label>
+<div id="price" class="price">₹0</div><button class="gold">Booking karein</button></form>
+<div id="paybox" class="card" hidden><h2 id="bid"></h2><div id="qr"></div>
+<p>QR scan karke payment karein, phir screenshot ya UTR daalein. Admin verify karega. QR se payment automatically verify nahi hota.</p></div>
+<h2>Meri bookings</h2><div id="mine"></div></section>
+<section id="admin" hidden><h2 id="who"></h2><button id="switch">User mode</button>
+<div class="row"><div class="card stat">Aaj ki kamai<b id="day"></b></div><div class="card stat">Mahine ki kamai<b id="month"></b></div></div>
+<input id="search" placeholder="Gaadi number, naam ya status search"><div id="all"></div><div id="rates" class="card"></div></section>
+<button id="back" hidden>Admin panel par wapas</button><button id="logout" hidden>Logout</button>
+<div class="term" id="term" aria-live="polite"></div>
+<footer class="card"><div id="social" class="row"></div><p id="credits"></p></footer></main>
+<div class="player"><button id="play" aria-label="Play ya pause">▶</button><select id="track"></select><input type="range" id="vol" min="0" max="1" step="0.05" aria-label="Volume"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="config.js"></script><script src="app.js"></script><script src="admin.js"></script><script src="v2.js"></script><script src="v3.js"></script><script src="v4.js"></script><script src="v5.js"></script></body></html>

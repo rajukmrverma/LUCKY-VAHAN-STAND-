@@ -1,0 +1,11 @@
+.quick{display:grid;grid-template-columns:1fr 1fr;gap:8px}.quick button{padding:18px;font-size:16px}
+.links a{animation:none;color:var(--fg)}.links .ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;border:1px solid #fff6}
+.links .ico img{width:28px;height:28px;padding:0;background:none;box-shadow:none;border-radius:0}
+.disc{touch-action:none;border-top-color:#fff;border-bottom-color:var(--v);user-select:none}
+.wave{display:inline-flex;gap:3px;height:14px;margin-left:12px;vertical-align:middle;visibility:hidden}
+.wave.go{visibility:visible}.wave b{width:3px;background:#3dff8f;animation:wv .8s ease-in-out infinite alternate}
+@keyframes wv{from{transform:scaleY(.2)}to{transform:scaleY(1)}}
+body.alog #user,body.alog .nav,body.alog footer{display:none!important}
+#auth>h2{display:none}body.alog #auth>h2{display:block}
+.bars{display:flex;gap:6px;align-items:flex-end;height:150px;text-align:center;font-size:10px}
+.bars div{flex:1}.bars i{display:block;background:var(--a);border-radius:6px 6px 0 0}

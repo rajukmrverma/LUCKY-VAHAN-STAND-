@@ -1,0 +1,27 @@
+.card,.player{position:relative;background:linear-gradient(135deg,#ffffff24,#ffffff08 45%,#ffffff14),var(--glass);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid #ffffff38;box-shadow:inset 0 1px 1px #fff8,inset 0 -8px 20px #ffffff0d,0 0 28px color-mix(in srgb,var(--v) 45%,transparent)}
+input,select,button{border-radius:18px;box-shadow:inset 0 1px 1px #fff4}
+input:focus,button:active{box-shadow:0 0 18px var(--a)}
+.logo{border:0;background:none;box-shadow:none;animation:float 4s ease-in-out infinite}
+.logo img{width:100%;filter:drop-shadow(0 0 16px var(--a))}
+body:before,body:after{content:"";position:fixed;z-index:-1;width:260px;height:260px;border-radius:50%;background:var(--v);filter:blur(90px);opacity:.45;left:-80px;top:20%;animation:float 9s ease-in-out infinite}
+body:after{background:var(--a);opacity:.2;left:auto;right:-90px;top:65%;animation-delay:-4s}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:5}
+.tabs{display:flex;gap:8px}.tabs .on{background:var(--a);color:#1d1530}
+.player{position:fixed;left:auto;right:12px;bottom:12px;width:max-content;display:block;border-radius:30px;padding:6px;z-index:8}
+.player #track{display:none}.player>#play,.player>#vol,.player>.next{display:none}
+.player.open{width:210px}.player.open>#play,.player.open>#vol,.player.open>.next{display:block;width:100%}
+.disc{width:52px!important;height:52px;border-radius:50%!important;margin:0 0 0 auto;display:block;background:repeating-radial-gradient(#111 0 3px,#333 4px 5px);border:3px solid var(--a);color:var(--a);animation:spin 3s linear infinite paused}
+.disc.go{animation-play-state:running}
+.notice{color:var(--a);text-align:center;font-weight:700}
+.links a{display:grid;justify-items:center;font-size:11px;text-decoration:none;flex:0 0 62px;animation:float 5s ease-in-out infinite}
+.links img{width:44px;height:44px;padding:9px;border-radius:14px;background:#fff;box-shadow:0 0 16px var(--v)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.grid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px}
+textarea{width:100%;min-height:80px;font:inherit;color:inherit;background:var(--glass);border-radius:16px;padding:10px}
+@keyframes float{50%{transform:translateY(-8px)}}@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*,body:before,body:after{animation:none!important}}
+/* gehre aur chamakdar rang */
+:root:not(.light){--bg:#07040f;--fg:#fff8e6;--glass:rgba(24,15,44,.9);--v:#8b4dff}
+:root:not(.light) .card,:root:not(.light) .player{background:linear-gradient(145deg,#ffffff14,#ffffff00 35%),var(--glass);border-color:color-mix(in srgb,var(--a) 65%,transparent)}
+h1,h2{text-shadow:0 0 14px color-mix(in srgb,var(--a) 60%,transparent)}
+.gold,.tabs .on{background-color:var(--a);color:#160d26;font-weight:800;box-shadow:0 0 22px color-mix(in srgb,var(--a) 65%,transparent)}
+input::placeholder,textarea::placeholder{color:var(--fg);opacity:.65}

@@ -1,0 +1,13 @@
+/* halka, transparent liquid glass */
+:root:not(.light){--bg:#0e0c16;--fg:#f3f1f7;--glass:rgba(255,255,255,.06);--v:#6f62a8}
+:root.light{--glass:rgba(255,255,255,.55)}
+:root:not(.light) .card,:root:not(.light) .player,.card{background:var(--glass);border:1px solid #ffffff26;box-shadow:inset 0 1px 1px #ffffff40,0 8px 24px #0003}
+input,select,button{box-shadow:inset 0 1px 1px #ffffff30}
+h1,h2{text-shadow:none}.gold,.tabs .on{box-shadow:none;animation:none}
+body:before{opacity:.22}body:after{opacity:.07}.logo img{filter:none}
+select option{color:#111;background:#fff}
+.tools,.fab{position:fixed;z-index:8;top:10px}.tools{left:6px;display:grid;gap:6px}
+.tools>*,.fab{width:44px!important;height:44px;border-radius:50%;padding:0;margin:0;display:grid;place-items:center;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid #fff4}
+.fab{right:6px;font-size:20px;background:var(--glass)}
+.tools input[type=color]{width:22px;height:22px}
+header{padding:0 46px}header h1{font-size:22px}
