@@ -1,6 +1,6 @@
 const CONFIG={
- SUPABASE_URL:"YAHAN PASTE KARO",
- SUPABASE_ANON_KEY:"YAHAN PASTE KARO", // sirf anon key, service_role kabhi nahi
+ SUPABASE_URL:"https://jdvvnpxknxlzwiicptkf.supabase.co",
+ SUPABASE_ANON_KEY:"sb_publishable_yZsmGvPrGwpWtNqcZ5DlNQ_FhvoJAy4", // sirf anon key, service_role kabhi nahi
  UPI_ID:"satishkeybot@naviaxis",
  BUSINESS_NAME:"LUCKY VAHAN STAND",
  CONTACT:"83180690534",
