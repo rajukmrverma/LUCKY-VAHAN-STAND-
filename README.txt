@@ -11,3 +11,4 @@ LUCKY VAHAN STAND
 10. v11.js, v11.css upload karein aur v11.sql SQL Editor me Run karein.
 11. v12.js, v12.css upload karein aur v12.sql SQL Editor me Run karein (ek baar).
 NOTE: config.js ko zip se bahar rakha gaya hai. GitHub wali config.js waisi hi rakhein.
+12. icons.js, v13.js, v13.css upload karein aur v13.sql SQL Editor me Run karein (ek baar).
