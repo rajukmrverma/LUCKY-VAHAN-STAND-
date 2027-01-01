@@ -1,0 +1,21 @@
+/* chhota sound button */
+.player .disc,.player>#play,.player>.skip,.player>.prevb{width:30px!important;height:30px!important;min-width:0!important;font-size:11px!important;margin:0!important;padding:0!important}
+.player{gap:3px!important;padding:3px!important;bottom:86px!important}
+.player.open>#vol{width:64px!important;height:18px!important;margin:0 2px!important}
+/* upar ka broadcast message */
+body{--bh:0px}
+body.bc{--bh:40px;padding-top:var(--bh)}
+#bcast{position:fixed;top:0;left:0;right:0;height:var(--bh);display:none;align-items:center;gap:8px;padding:0 10px;z-index:12;background:linear-gradient(90deg,#c9971c,#f7dc83);color:#1b1205;font-size:13px;font-weight:700;box-shadow:0 2px 12px #0008}
+body.bc #bcast{display:flex}
+#bcast span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bcast button{width:auto!important;margin:0!important;padding:3px 10px!important;border-radius:14px!important;font-size:12px;background:#1b1205;color:#f7dc83}
+.tools,.fab{top:calc(10px + var(--bh))!important}
+#gate{top:calc(62px + var(--bh))!important}
+.tick{top:var(--bh)!important}
+.danger{background:#b3261e!important;color:#fff!important}
+.bk{border:1px solid #ffffff26;border-radius:16px;padding:8px;margin:8px 0;font-size:13px}
+.bk.in{border-color:#3dff8f;box-shadow:0 0 12px #3dff8f55}
+.cust>summary{font-size:15px;padding:6px 0;cursor:pointer}
+.cust textarea{min-height:56px}
+.item button{width:auto!important;flex:none;margin:0 0 0 6px!important;padding:6px 10px!important}
+body.staff .chipsbar{padding-left:52px}

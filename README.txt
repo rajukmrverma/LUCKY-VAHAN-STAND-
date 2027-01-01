@@ -9,3 +9,5 @@ LUCKY VAHAN STAND
 8. v7.js, v7.css aur parking folder bhi upload karein.
 9. v8.js, v8.css upload karein aur v8.sql SQL Editor me Run karein.
 10. v11.js, v11.css upload karein aur v11.sql SQL Editor me Run karein.
+11. v12.js, v12.css upload karein aur v12.sql SQL Editor me Run karein (ek baar).
+NOTE: config.js ko zip se bahar rakha gaya hai. GitHub wali config.js waisi hi rakhein.
