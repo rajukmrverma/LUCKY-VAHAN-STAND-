@@ -8,3 +8,4 @@ LUCKY VAHAN STAND
 7. v6.js bhi upload karein.
 8. v7.js, v7.css aur parking folder bhi upload karein.
 9. v8.js, v8.css upload karein aur v8.sql SQL Editor me Run karein.
+10. v11.js, v11.css upload karein aur v11.sql SQL Editor me Run karein.
